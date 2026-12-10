@@ -4,7 +4,7 @@
 
 # 💫 À propos de moi :
 
-👩🏾‍💻 Développeuse junior polyvalente | Web • Mobile • BDD • Réseaux
+👩🏾‍💻 Développeuse polyvalente | Web • Mobile • BDD • Réseaux
 
 🎓 Parcours :
 - BTS Systèmes Numériques
