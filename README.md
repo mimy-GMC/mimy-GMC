@@ -13,7 +13,7 @@
 
 🛠️ Ce que je maîtrise :
 - Front : React, JavaScript, TypeScript, HTML/CSS, Bootstrap, TailwindCSS
-- Back : Python, PHP
+- Back : Python, PHP, Java
 - Biblio : Tkinter, PyQt
 - Mobile : React Native (Expo)
 - BDD : SQL, MySQL, SQLite; notions NoSQL: MongoDB
